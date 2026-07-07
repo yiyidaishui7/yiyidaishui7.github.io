@@ -1,0 +1,49 @@
+# 交易流水 —— 只增不改；改错用 type: correction 冲正记录
+# 教育与模拟用途，非投资建议
+version: 1
+transactions:
+  - id: 1
+    date: "2026-06-30"          # TO CONFIRM: 实际入金日期
+    type: deposit
+    amount_sgd: 1600.00
+    fx_rate_sgd_usd: 0.74       # TO CONFIRM
+    amount_usd: 1184.00
+    note: "初始入金"
+
+  - id: 2
+    date: "TO CONFIRM"           # 用户历史操作，日期未知
+    type: buy_backfill
+    symbol: MSFT
+    shares: 1.0
+    price: 473.00                # TO CONFIRM: 口述「现价473」按成本记录
+    amount_usd: 473.00
+    funded_from: "TO CONFIRM"    # 是否占用 1600 新币入金
+    note: "旧持仓回填；接近当时 52 周高点 555 买入"
+
+  - id: 3
+    date: "TO CONFIRM"
+    type: buy_backfill
+    symbol: MU
+    shares: 0.1
+    price: 1109.60
+    amount_usd: 110.96
+    funded_from: "TO CONFIRM"
+    note: "旧持仓回填；ATH 1213（2026-06-25）附近买入"
+
+  - id: 4
+    date: "2026-07-06"
+    type: dca
+    symbol: VOO
+    shares: 0.1086
+    price: 690.62
+    amount_usd: 75.00
+    note: "首次定投（TO CONFIRM 是否成交；份额按 7/7 查得价格估算，成交确认后校正）"
+
+  - id: 5
+    date: "2026-07-06"
+    type: dca
+    symbol: VTV
+    shares: 0.2285
+    price: 218.81
+    amount_usd: 50.00
+    note: "首次定投（TO CONFIRM 是否成交；份额按 7/7 查得价格估算，成交确认后校正）"

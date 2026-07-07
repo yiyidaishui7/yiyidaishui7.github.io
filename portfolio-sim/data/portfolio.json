@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-07-07",
+  "base_currency": "USD",
+  "disclaimer": "教育与模拟用途，非投资建议",
+  "totals": {
+    "market_value": 1662.53,
+    "holdings_value": 603.53,
+    "cash": 1059.0,
+    "invested_cost": 708.96,
+    "unrealized_pl": -105.43,
+    "unrealized_pl_pct": -14.87
+  },
+  "runway": {
+    "weekly_dca_total": 125.0,
+    "weeks_remaining": 8.5,
+    "refill_threshold": 500.0
+  },
+  "positions": [
+    { "symbol": "MSFT", "name": "Microsoft", "type": "核心质量股", "shares": 1.0, "cost_basis": 473.0, "last_price": 386.74, "market_value": 386.74, "pl": -86.26, "pl_pct": -18.24, "weight_pct": 23.3, "rule": "逻辑止损：每季财报复查；>25% 减仓" },
+    { "symbol": "MU", "name": "Micron", "type": "投机周期股", "shares": 0.1, "cost_basis": 1109.6, "last_price": 917.91, "market_value": 91.79, "pl": -19.17, "pl_pct": -17.28, "weight_pct": 5.5, "rule": "硬止损 $832 清仓；回本 $1,109 卖半" },
+    { "symbol": "VOO", "name": "Vanguard S&P 500", "type": "核心 ETF", "shares": 0.1086, "cost_basis": 690.62, "last_price": 690.62, "market_value": 75.0, "pl": 0.0, "pl_pct": 0.0, "weight_pct": 4.5, "rule": "定投机械执行，永不止损" },
+    { "symbol": "VTV", "name": "Vanguard Value", "type": "核心 ETF", "shares": 0.2285, "cost_basis": 218.81, "last_price": 218.81, "market_value": 50.0, "pl": 0.0, "pl_pct": 0.0, "weight_pct": 3.0, "rule": "定投机械执行，永不止损" }
+  ],
+  "allocation": [
+    { "label": "现金", "value": 1059.0, "pct": 63.7 },
+    { "label": "MSFT", "value": 386.74, "pct": 23.3 },
+    { "label": "MU", "value": 91.79, "pct": 5.5 },
+    { "label": "VOO", "value": 75.0, "pct": 4.5 },
+    { "label": "VTV", "value": 50.0, "pct": 3.0 }
+  ],
+  "dca_plans": [
+    { "symbol": "VOO", "amount": 75.0, "frequency": "每周一", "next": "2026-07-13" },
+    { "symbol": "VTV", "amount": 50.0, "frequency": "每周一", "next": "2026-07-13" }
+  ],
+  "triggers": [
+    { "symbol": "MU", "kind": "硬止损", "level": 832.0, "current": 917.91, "distance_pct": -9.4 },
+    { "symbol": "MU", "kind": "回本止盈(卖半)", "level": 1109.6, "current": 917.91, "distance_pct": 20.9 }
+  ],
+  "reviews": [
+    { "date": "2026-07-07", "week": 1, "title": "首次复盘：建账 + 第1课 估值指标", "summary": "全部持有，定投照常；MSFT -18.2% / MU -17.3% 均不卖；跑道 8.5 周", "file": "reviews/2026-07-07-review.md" }
+  ]
+}
